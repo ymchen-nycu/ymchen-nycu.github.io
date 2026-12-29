@@ -1,30 +1,5 @@
 {
     "MS": {
-        "115": {
-            "folder": "images/Members/MS/115",
-            "members": [
-                {
-                    "name": "王煒華",
-                    "desc": "<b>Email:</b><br><a href='mailto:h91817gg@gmail.com'>h91817gg@gmail.com</a>",
-                    "photo": "Hank_Wang.jpg"
-                },
-                {
-                    "name": "卓奕融",
-                    "desc": "",
-                    "photo": "Yirong_Zhuo.jpg"
-                },
-                {
-                    "name": "楊家鴻",
-                    "desc": "<b>Email:</b><br><a href='mailto:t8036072@gmail.com'>t8036072@gmail.com</a>",
-                    "photo": "Jiahong_Yang.jpg"
-                },
-                {
-                    "name": "黃冠穎",
-                    "desc": "<b>Email:</b><br><a href='mailto:a284191577@gmail.com'>a284191577@gmail.com</a>",
-                    "photo": "Guanying_Huang.jpg"
-                }
-            ]
-        },
         "116": {
             "folder": "images/Members/MS/116",
             "members": [

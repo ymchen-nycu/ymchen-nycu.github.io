@@ -164,6 +164,31 @@
             }
         ]
     },
+    "115": {
+        "folder": "images/Members/Alumni/115",
+        "members": [
+            {
+                "name": "王煒華",
+                "desc": "<b>Thesis:</b><br>適用於文字語意通訊之混合式與全神經網路傳輸架構<br>Hybrid and Fully Neural Transmission Architectures for Text Semantic Communication<br><br><b>Email:</b><br><a href='mailto:h91817gg@gmail.com'>h91817gg@gmail.com</a>",
+                "photo": "Hank_Wang.jpg"
+            },
+            {
+                "name": "卓奕融",
+                "desc": "<b>Thesis:</b><br>一種用於下行正交時頻空間-稀疏碼多重接取系統的延遲-都卜勒域渦輪式 MMSE-MPA 接收器<br>A Delay-Doppler Domain Turbo MMSE-MPA Receiver for Downlink OTFS-SCMA Systems",
+                "photo": "Yirong_Zhuo.jpg"
+            },
+            {
+                "name": "楊家鴻",
+                "desc": "<b>Thesis:</b><br>用於虹膜模糊保險箱加密系統之特徵映射與低密度奇偶檢查碼聯合設計框架<br>A Joint Feature Mapping and LDPC Code Design Framework for Iris Fuzzy Vault Cryptosystems<br><br><b>Email:</b><br><a href='mailto:t8036072@gmail.com'>t8036072@gmail.com</a>",
+                "photo": "Jiahong_Yang.jpg"
+            },
+            {
+                "name": "黃冠穎",
+                "desc": "<b>Thesis:</b><br><br><br><br><b>Email:</b><br><a href='mailto:a284191577@gmail.com'>a284191577@gmail.com</a>",
+                "photo": "Guanying_Huang.jpg"
+            }
+        ]
+    },
     "PhD": {
         "folder": "images/Members/Alumni/PhD",
         "members": [
